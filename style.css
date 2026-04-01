@@ -1,0 +1,538 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    background-color:#3C3C3C ;
+    color: white;
+    padding-bottom: 1rem;
+}
+.symbols{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    z-index: 2;
+    width: 3rem;
+    right: 1em;
+}
+#heading-start{
+    font-family: 'Lato',sans-serif;
+    position: absolute;
+    color: white;
+    z-index: 2;
+    margin-left: 2em;
+    font-size: 3em;
+    font-weight: bolder;
+}
+#arrow{
+    display: none;
+}
+nav{
+    background-color:#3C3C3C ;
+    color: white;
+    border: 1px solid #F8B300;
+    display: flex;  
+    justify-content: space-between; 
+    padding: 0px 2rem;
+}
+
+.a1{
+    height:1rem; width:1rem; background-color: white; color:black;
+    text-align: center;
+}
+.right,.three ,.left {
+    align-self: center;
+    gap: 0.5rem;
+    display: flex;
+}
+
+
+.yellow{
+    border: 1px solid #F8B300;
+    width: 80%;
+    margin:0px auto;
+}
+.patents{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70vw;
+    margin: 6% auto;
+    flex-wrap: nowrap;
+
+}
+.box1{
+    padding-right: 30px;
+}
+.noticeboard{
+    display: flex;
+    width: 78vw;
+    margin: 0px auto;
+}
+.bigbox{
+    background-color: #99BBD159;
+    padding: 20px;
+    border-radius: 4px;
+}
+.last{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin: 0px auto;
+    margin-top: 8%;
+}
+.last img{
+    width: 12rem;
+}
+.ice{
+    display: flex;
+    padding:20px;
+
+}
+.last ul li{
+    list-style: none;
+    margin-bottom: 8px;
+}
+.foot ul{
+    display: flex;
+    list-style: none;
+    justify-content:flex-start;
+    
+
+}
+.patents button{
+    margin-top: 3%;
+    margin-right: 2%;
+    padding: 5px;
+    background-color: white;
+}
+.new{
+    font-size: 1em;
+}
+.foot li{
+    margin:10px;
+}
+.foot{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: white;
+
+}
+.foot2{
+    align-self: center;
+}
+.lastt{
+    background-color: rgb(0, 0, 0,0.8);
+    color:white;
+    text-align:center;
+    height:5vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+/* .right{
+    display:flex;
+} */
+.ice1{
+    padding:17px;
+    border:1.5px solid rgb(128, 128, 128,0.2);
+    margin-right:5px;
+}
+.ice2{
+    align-self: center;
+}
+.que{
+    display: flex;
+    justify-content: space-between;
+}
+.light{
+    background-color: black;
+    color: rgb(255, 255, 255,0.9);
+    padding: 2rem ;
+}
+#campus{
+    display: none;
+    position: relative;
+}
+.ch{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 5px 10px;
+}
+#para{
+    padding-top: 30px;
+}
+#para button{
+    margin-top:20px;
+}
+.patents img{
+    width: 35vw;
+    padding:0px  30px;
+}
+#up,#down{
+    display: none;
+}
+.name {
+    color: white;
+    display: flex;
+    margin: 0.1rem auto; 
+    align-items: center;
+    justify-content:center;
+}
+#logo{
+    width: 3em;
+}
+
+.second{
+    display: flex;
+    flex-direction: column;
+    font-size: 1em;
+    align-self: center;
+    
+}
+.second p {
+    font-size:1.25em;
+}
+.vid{
+    width: 100%;
+    height: 650px;
+    position: relative;
+    display: block;
+}
+#myVideo {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+nav span{
+    display: flex;
+    margin: 0 10vw;
+}
+.first{
+    margin: 0.5em;
+    font-size: 1em;
+}
+.alt{
+    display: none;
+    text-align: center;
+    margin-top: 0.5rem;
+    margin-bottom: 0.1rem;
+}
+
+.second{
+    margin: 20px 10px;
+}
+.collect{
+    font-family: "lato";
+    display: flex;
+    margin: 1em auto;
+    width: 80%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+.collect div{
+    margin: 0 0.5%;
+    display: flex;
+}
+
+.research{
+    display: flex;
+    width: 80%;
+    margin: 1rem auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.small{
+    display: flex;
+    flex-direction: column;
+    width: 20rem;
+   
+}
+.big{
+    display: flex;
+    flex-direction: column;
+    width: 40rem;
+}
+.horizon{
+    display: flex;
+    flex-direction: row;
+    margin: 1rem;
+    
+}
+
+
+.small img , .big img{
+    height: auto;
+    width: 100%;
+
+}
+.one{
+    position:relative ;
+    display: flex;
+    align-items: center;
+
+}
+/* #tech{
+    height: 52%;
+} */
+/* .one{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100vw;
+    min-height: 110vh;
+    background-size: cover;
+    background-position: center;
+    
+} */
+/* .one >:nth-of-type(2){
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    padding-right: 30px;
+}
+.one >:nth-of-type(1){
+    align-self: center;
+    color: white;
+    font-weight: bold;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 70px;
+    line-height: 60px;
+    letter-spacing: 1%;
+    text-transform: uppercase;
+    padding-left: 90px;
+
+}
+.one svg{
+    margin: 5px 0px;
+} */
+
+.container{
+    display:flex;
+    align-items: center;
+    width: 80%;
+    margin: -2% auto 0 auto;
+    z-index: 2;
+   position: relative;
+   flex-wrap: nowrap;
+}
+
+.boxes img,.box3 img{
+    width: 100%;
+    height: auto;
+}
+.recent {
+    display: flex;
+    width: 78%;
+    flex-direction: row;
+    justify-content:space-between;
+    color: black;
+    height: fit-content;
+    margin: 10px auto 25px auto;
+    padding: 20px;
+    flex-wrap: nowrap;
+}
+.events{
+    align-self: center;
+   
+}
+.events ul{
+    margin-top: 20%;
+    list-style: none;
+    font-weight:100;
+    font-size: 1em;
+}
+.events li{
+    gap: 10%;
+}
+
+.gallery{
+    display:flex;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 5% auto;
+    justify-content: space-evenly;
+    width: 78%;
+}
+.gallery img{
+    width: 70%;
+    height: auto;
+    padding: 3% 0px;
+}
+.milestones ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    width: 78vw;
+    margin: 20px auto;
+    font-size: larger;
+    color: gray;
+
+}
+.milestones ul i{
+    font-size: 8px;
+
+}
+
+
+.rec{
+    background-color: #99BBD1;
+    width: 100%;
+}
+.achievements{
+    display:flex;
+    width:78%;
+    justify-content: center;
+    margin: 0px auto;
+    align-items: center;
+    gap: 1rem;
+}
+.achievements div img{
+    width: 100%
+}
+.conquer{
+    margin:1rem ;
+    margin-bottom: 4rem;
+}
+.com{
+    margin: 4rem auto;
+    text-align: center;
+    font-weight: 800;
+    font-size:xx-large;
+    
+}
+.item svg{
+    height: 100%;
+    width: 100%;
+    margin-top: 0%;
+}
+.card{
+    display: none;
+}
+/* #ind{
+    margin: 0px 1rem;
+} */
+.pic{
+    display: flex;
+    align-items: center;
+    width: 80%; 
+    margin: 0px auto;  
+    flex-wrap: nowrap;  
+}
+.foot3{
+    display: none;
+    background-color:black;
+    text-align: center;
+    color: white;
+}
+#black{
+    color: orange;
+    height: fit-content;
+}
+
+@media (max-width:900px) {
+    .op,.collect,.change,.events ,.foot2,.vid,.point{
+        display: none;
+    }
+    #arrow{
+        display: block;
+    }
+    #fix{
+        display: flex;
+    }
+    #black{
+        display: flex;
+        background-color: black;
+        color: white;
+        width: 4em;
+        height: 2em;
+        /* text-align: center; */
+        justify-content: center;
+        align-items: center;
+        padding-top: 1em;
+    }
+    .alt,#up,#down{
+        display: block;
+    }
+    .name{
+        padding: 0px 2rem;
+        justify-content: space-between;
+    }
+    /* .collect{
+        display: none;
+    } */
+    .container{
+        flex-wrap: wrap;
+        margin-top: -20%;
+    }
+    .boxes{
+        width: 50%;
+    }
+    .patents , .recent, .pic,.noticeboard{
+        flex-wrap: wrap;
+    }
+    
+    #ind , #point{
+        display: none;
+    }
+    .patents img{
+        width: 100%;
+        height: auto;
+    }
+    .bigbox{
+        background-color: oklab(92.361% 0.00817 0.04778);
+        margin: 4% 0%;
+    }
+    .last{
+        flex-direction: column;
+        justify-content: center;
+    }
+    .new{
+        margin-left: 10%;
+        font-size: 2rem;
+    }
+    .new img{
+        width: 80%;
+    }
+    .foot3{
+        display: block;
+    }
+    #campus{
+        display: block;
+    }
+    #campus img{
+        width: 100vw;
+        object-fit: cover;
+    }
+    .rec{
+        background-color: #F8B300;
+        padding-bottom: 5rem ;
+    }
+    .gallery {
+        width: 100%;
+        margin-top: 0px;
+    }
+    .gallery img{
+        width: 90%;
+    }
+    .card{
+        display: block;
+        background-color: black;
+        color: white;
+        margin: 0px;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+
+}
