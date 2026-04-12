@@ -66,11 +66,20 @@ nav{
     height:1vw; width:1vw; background-color: white; color:black;
     text-align: center;
 }
-.right,.three ,.left {
+.three{
+    margin: 0 1vw;
     align-self: center;
     gap: 0.5rem;
     display: flex;
     font-size: 1vw;
+
+}
+.right,.left {
+    align-self: center;
+    gap: 0.5rem;
+    display: flex;
+    font-size: 1vw;
+    margin: auto 3vw;
 }
 
 .yellow{
@@ -747,6 +756,13 @@ nav{
 #patent-text{
     font-size: 4vw;
 }
+#patent-img , #para{
+    width: 90vw;
+    height: auto;
+}
+#para{
+    margin: 0 2vw;
+}
 #logo{
     width: 8vw;
 }
@@ -755,6 +771,9 @@ nav{
 }
 #fog-title{
     font-size: 4vw;
+}
+#fog-text{
+    font-size: 2vw;
 }
 .box2{
     font-size: 3vw;
@@ -887,8 +906,12 @@ vPatent, .nextPatent {
     .blueBox{
         background-color: #f4b400;
     }
-    .patents , .recent,.noticeboard{
+     .recent,.noticeboard{
         flex-wrap: wrap;
+    }
+    .patents{
+        display: flex;
+        flex-direction: column;
     }
     .noticeboard{
        width: 90vw; 
@@ -1003,6 +1026,14 @@ vPatent, .nextPatent {
     .gallery img{
         width: 90%;
     }
+    .gallery_header{
+        background-color: #111;
+        color: white;
+        font-family: 'Lato';
+        display: flex;
+        justify-content: space-between;
+        padding: 2vw 4vw;
+    }
     .card{
         display: inline-block;
         background-color: black;
@@ -1053,8 +1084,15 @@ vPatent, .nextPatent {
 
   .conquer{
     width: 95vw;
+    height: 90vw;
     margin-bottom: 0;
 
+  }
+  .light h3{
+    font-size: 2.5vw;
+  }
+  #patent-text{
+    font-size: 2.5vw;
   }
 
 }
