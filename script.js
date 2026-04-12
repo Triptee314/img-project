@@ -155,33 +155,33 @@ dots.forEach((dot, i) => {
 const achData = [
   {
     img: "photos/image2.png",
-    title: "Perovskite Start-Up Wins",
-    text: "IIT Roorkee's Perovskite Innovation Pvt Ltd wins Indian Oil's Start-Up Challenge..."
+    title: "IIT Roorkee's Perovskite Start-Up Wins in IOCL Challenge for Solar Innovation",
+    text: "IIT Roorkee's Perovskite Innovation Pvt Ltd wins Indian Oil's Start-Up Challenge award, aiming to drive green energy initiatives for a sustainable future. Know details here Perovskite Innovation Pvt Ltd, an Indian"
   },
   {
     img: "photos/image3.png",
-    title: "Gun-shot Detection Tech",
-    text: "A startup incubated at IIT Roorkee has secured the top spot in Dare to Dream contest..."
+    title: "IIT Roorkee-based startup develops gun-shot detection technology",
+    text: "A startup, Linearised Amplifier Technologies and Services (Linear-AmpTech), incubated at iHub DivyaSampark of Indian Institute of Technology (IIT) Roorkee has secured the top spot in the Dare to Dream 4.0 contest"
   },
   {
     img: "photos/image4.png",
-    title: "Energy Storage Study",
-    text: "IIT Roorkee leads research on advanced grid-scale energy storage technologies..."
+    title: "IIT Roorkee leads study on Advanced Grid-Scale Energy Storage Technologies",
+    text: "This comprehensive study positions IIT Roorkee at the forefront of cutting-edge research, showcasing its dedication to providing India-centric solutions for a sustainable and resilient energy future"
   },
   {
     img: "photos/image5.png",
     title: "New Innovation 1",
-    text: "Some new achievement description here..."
+    text: "This comprehensive study positions IIT Roorkee at the forefront of cutting-edge research, showcasing its dedication to providing India-centric solutions for a sustainable and resilient energy future."
   },
   {
     img: "photos/image6.png",
     title: "New Innovation 2",
-    text: "Another achievement description..."
+    text: "A startup, Linearised Amplifier Technologies and Services (Linear-AmpTech), incubated at iHub DivyaSampark of Indian Institute of Technology (IIT) Roorkee has secured the top spot in the Dare to Dream 4.0 contest"
   },
   {
     img: "photos/device.png",
     title: "New Innovation 3",
-    text: "More achievements..."
+    text: "IIT Roorkee's Perovskite Innovation Pvt Ltd wins Indian Oil's Start-Up Challenge award, aiming to drive green energy initiatives for a sustainable future. Know details here Perovskite Innovation Pvt Ltd, an Indian"
   }
 ];
 

@@ -214,7 +214,9 @@ nav{
     /* height: 15vw; */
     overflow: hidden;
 }
-
+.light h3{
+    font-size: 1vw;
+}
 #fog-text{
     margin: 1vw 0;
 }
@@ -245,6 +247,7 @@ nav{
 }
 
 .light p{
+    margin: 1vw;
   overflow: hidden;
   display: -webkit-box;
   -webkit-line-clamp: 4;   /* max lines */
@@ -265,6 +268,7 @@ nav{
     padding: 1vw 2vw;
 }
 #para{
+    width: 50vw;
     top: 10px;
     text-align: justify;
 }
@@ -309,7 +313,7 @@ nav{
 }
 #myVideo {
     height: 100%;
-    width: 100%;
+    width: 100vw;
     object-fit: cover;
 }
 
@@ -602,9 +606,12 @@ nav{
     display: grid;
     grid-template-rows: 2fr 1.5fr;
     margin:0.5vw;
-    width: 40vw;
+    width: 42vw;
+    height: 30vw;
 }
-
+.holder{
+    width: 100%;
+}
 .conquer img{
   width: 100%;
   height: 100%;  
@@ -646,7 +653,14 @@ nav{
     font-size: 2em;
     padding: 0px 1em;
 }
-
+#slider-img{
+    width: 53vw;
+    height: 30vw;
+}
+#patent-img{
+    width: 35vw;
+    height: 25vw;
+}
 .ach-wrapper{
   display: flex;
   gap: 20px;
